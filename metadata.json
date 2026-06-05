@@ -1,0 +1,6 @@
+{
+  "name": "Juan José García Ochoa",
+  "description": "Portal legislativo y módulo de participación ciudadana de Juan José García Ochoa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

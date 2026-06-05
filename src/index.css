@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Custom palette colors based on #004791 Azul Institucional */
+  --color-brand-blue: #004791;
+  --color-brand-blue-dark: #002d5e;
+  --color-brand-blue-light: #1a75d1;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-dark: #aa8c2c;
+  --color-brand-gold-light: #ffd754;
+
+  /* Party colors for political thematic accuracy */
+  --color-party-prd: #FEDF00;
+  --color-party-prd-dark: #D4B900;
+  --color-party-morena: #8A1C14;
+  --color-party-morena-dark: #66100B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
